@@ -1,0 +1,92 @@
+{
+  "users": {
+    "portal-stripe@example.com": {
+      "id": "0e28a072-d8e9-49c9-a75e-23b2d8c37023",
+      "email": "portal-stripe@example.com",
+      "passwordHash": "c5ff94af04fe734f4c1fed4afc1557598c370f05fb41cc3bbcc1d1f02e6e126582b325fe7cdea3d06c936490964276673a9015e38d0a76be7b3ecaebdddce579",
+      "passwordSalt": "fddacf63183226ddd90cd1e9f827b72b",
+      "createdAt": 1779147103597,
+      "updatedAt": 1779147103597
+    },
+    "no-customer@example.com": {
+      "id": "19cc0b08-a747-4194-8073-dd664fa52883",
+      "email": "no-customer@example.com",
+      "passwordHash": "35de9b22114c44984e11c8dd5d0ad81fd704fafdb1d0b802e0b7c4535d4455cadf538b171e77b7ba56684b43bbf8a1d6ffef2063d178f27eb716f53b2afcf6ac",
+      "passwordSalt": "9351dbef7c8838ee42bfb5be0b2cf0e0",
+      "createdAt": 1779147103782,
+      "updatedAt": 1779147103782
+    }
+  },
+  "sessions": {
+    "ucfpz0x9vlWwxe8aDrzKBFd9x9eOKuf-QOuA5Ot1Mf8.WxrBs0XZTdSC9Cib-s0MgSOeC0DO3V378yXX6dd2dnE": {
+      "token": "ucfpz0x9vlWwxe8aDrzKBFd9x9eOKuf-QOuA5Ot1Mf8.WxrBs0XZTdSC9Cib-s0MgSOeC0DO3V378yXX6dd2dnE",
+      "userId": "0e28a072-d8e9-49c9-a75e-23b2d8c37023",
+      "email": "portal-stripe@example.com",
+      "createdAt": 1779147103709,
+      "expiresAt": 1781739103709
+    },
+    "cu_3Ktx-NQtc0u-2qfyj1lk_8OBYtNagcl39P7J1P48.F5lw7bJieJTBaJ8ZTg2z0AJKK3Il_ZAUHugowjHH5GY": {
+      "token": "cu_3Ktx-NQtc0u-2qfyj1lk_8OBYtNagcl39P7J1P48.F5lw7bJieJTBaJ8ZTg2z0AJKK3Il_ZAUHugowjHH5GY",
+      "userId": "19cc0b08-a747-4194-8073-dd664fa52883",
+      "email": "no-customer@example.com",
+      "createdAt": 1779147103890,
+      "expiresAt": 1781739103890
+    }
+  },
+  "subscriptions": {
+    "portal-stripe@example.com": {
+      "email": "portal-stripe@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "stripe",
+      "source": "webhook",
+      "customerId": "cus_portal_123",
+      "updatedAt": 1779147103760
+    },
+    "no-customer@example.com": {
+      "email": "no-customer@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "stripe",
+      "source": "webhook",
+      "updatedAt": 1779147103777
+    }
+  },
+  "webhookEvents": {
+    "evt_portal_lookup_1": 1779147103591,
+    "evt_portal_lookup_2": 1779147103777
+  },
+  "analyticsEvents": [],
+  "revenueEvents": [
+    {
+      "id": "1e833da8-a049-47dc-9061-a4b23a8d7cb9",
+      "email": "portal-stripe@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103590
+    },
+    {
+      "id": "66380083-d64b-431a-9a21-fb434a858c66",
+      "email": "no-customer@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103777
+    }
+  ],
+  "webhookHealth": {
+    "totalReceived": 2,
+    "processedEvents": 2,
+    "duplicateEvents": 0,
+    "signatureMissing": 0,
+    "signatureInvalid": 0,
+    "parseErrors": 0,
+    "invalidPayload": 0,
+    "processingErrors": 0,
+    "lastEventAt": 1779147103777,
+    "lastErrorAt": null
+  }
+}

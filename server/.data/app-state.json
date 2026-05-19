@@ -1,0 +1,63 @@
+{
+  "users": {
+    "admin@magicwriter.com": {
+      "id": "d72d0204-9b1b-4e16-81f7-8ab9f1833fe8",
+      "email": "admin@magicwriter.com",
+      "passwordHash": "de02b8487449aed78c3a2a7470e0f78a077e948cb61c084bb9025172c6849af0758448a4b0c50eef6feadea71e98cc279942857ad6c19a09be98e6d32e1fc740",
+      "passwordSalt": "4e5ae993312e38d6ff7b2df74a2e6bed",
+      "createdAt": 1779147372046,
+      "updatedAt": 1779147372046
+    }
+  },
+  "sessions": {
+    "KciU6hVKoqoBa0QL25h3Lkv4YuOYeaYLwZVli6I6wj0.0KL3prUwo9xeDR91mKnR5mtBThDiz1juZMuV_lv1yIw": {
+      "token": "KciU6hVKoqoBa0QL25h3Lkv4YuOYeaYLwZVli6I6wj0.0KL3prUwo9xeDR91mKnR5mtBThDiz1juZMuV_lv1yIw",
+      "userId": "d72d0204-9b1b-4e16-81f7-8ab9f1833fe8",
+      "email": "admin@magicwriter.com",
+      "createdAt": 1779147372239,
+      "expiresAt": 1781739372239
+    },
+    "AjXwn-EpiS66dUC0iv9MSRjORFfRjncOM7XTkWeM1Vo.bKN7TmlND8kJA1LHcpp5WuTIXkiQPIi_MaqLgsGGpQQ": {
+      "token": "AjXwn-EpiS66dUC0iv9MSRjORFfRjncOM7XTkWeM1Vo.bKN7TmlND8kJA1LHcpp5WuTIXkiQPIi_MaqLgsGGpQQ",
+      "userId": "d72d0204-9b1b-4e16-81f7-8ab9f1833fe8",
+      "email": "admin@magicwriter.com",
+      "createdAt": 1779147441966,
+      "expiresAt": 1781739441966
+    }
+  },
+  "subscriptions": {
+    "admin@magicwriter.com": {
+      "email": "admin@magicwriter.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "mock",
+      "source": "checkout",
+      "updatedAt": 1779147226704
+    }
+  },
+  "webhookEvents": {},
+  "analyticsEvents": [],
+  "revenueEvents": [
+    {
+      "id": "6b41676d-1763-4d96-b7eb-e6f11e28c83a",
+      "email": "admin@magicwriter.com",
+      "source": "checkout",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147226704
+    }
+  ],
+  "webhookHealth": {
+    "totalReceived": 0,
+    "processedEvents": 0,
+    "duplicateEvents": 0,
+    "signatureMissing": 0,
+    "signatureInvalid": 0,
+    "parseErrors": 0,
+    "invalidPayload": 0,
+    "processingErrors": 0,
+    "lastEventAt": null,
+    "lastErrorAt": null
+  }
+}

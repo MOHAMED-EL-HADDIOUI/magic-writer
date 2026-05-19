@@ -1,0 +1,85 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  passwordSalt String
+  createdAt    Int
+  updatedAt    Int
+
+  sessions      Session[]
+  subscriptions BillingSubscription[]
+}
+
+model Session {
+  token     String @id
+  userId    String
+  email     String
+  createdAt Int
+  expiresAt Int
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model BillingSubscription {
+  id               String  @id @default(uuid())
+  email            String  @unique
+  planId           String
+  status           String
+  provider         String
+  source           String
+  customerId       String?
+  subscriptionId   String?
+  currentPeriodEnd Int?
+  updatedAt        Int
+
+  user User @relation(fields: [email], references: [email], onDelete: Cascade)
+}
+
+model AnalyticsEvent {
+  id           String  @id @default(uuid())
+  category     String
+  action       String
+  label        String
+  value        Float?
+  page         String
+  metadata     String // Stored as JSON string
+  receivedAt   Int
+  sessionEmail String?
+}
+
+model RevenueEvent {
+  id             String @id @default(uuid())
+  email          String
+  source         String
+  previousMrrUsd Float
+  nextMrrUsd     Float
+  deltaMrrUsd    Float
+  occurredAt     Int
+}
+
+model WebhookEvent {
+  eventId    String @id
+  processedAt Int
+}
+
+model WebhookHealth {
+  id               Int  @id @default(1)
+  totalReceived    Int
+  processedEvents  Int
+  duplicateEvents  Int
+  signatureMissing Int
+  signatureInvalid Int
+  parseErrors      Int
+  invalidPayload   Int
+  processingErrors Int
+  lastEventAt      Int?
+  lastErrorAt      Int?
+}

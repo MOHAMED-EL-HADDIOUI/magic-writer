@@ -1,0 +1,128 @@
+{
+  "users": {
+    "valid-sig@example.com": {
+      "id": "80aa3045-51ff-432c-a531-98ba84a5f722",
+      "email": "valid-sig@example.com",
+      "passwordHash": "79aa51a0c02efc60cf24a4f948f37b5c483a89fec9a7800f6ea1dada212534db2cae4291ed6e061712558cd77554539504e0d48c6ac845b48242d158cf4a5e4c",
+      "passwordSalt": "b7efff3a47e2976466291efcba394355",
+      "createdAt": 1779147103578,
+      "updatedAt": 1779147103578
+    },
+    "duplicate-sig@example.com": {
+      "id": "5168d7b5-aa97-4685-8ffa-38f308ffecd2",
+      "email": "duplicate-sig@example.com",
+      "passwordHash": "81a8307e6a5d4c8ec07ad540af488c3c97f910db966cec025b34d30a37c82ee18416b7ee4618e9ff1b2b54495b671d0c701ffaea3443d658fda3a07c0bab0a3e",
+      "passwordSalt": "1b58dc5ff08c158a313eaca4c091f702",
+      "createdAt": 1779147103733,
+      "updatedAt": 1779147103733
+    },
+    "team-metrics@example.com": {
+      "id": "985e4bb6-5cdc-4781-9481-c7f9dd92753e",
+      "email": "team-metrics@example.com",
+      "passwordHash": "68eb668b61454164a0a6f924286e383d02ad166157e9ad13b0a397066d35220e82b3fe5cfc73464fd41bbbc663db581fb1e3b59cee34a1ed5ebfcb69add43e3d",
+      "passwordSalt": "7ba88d799136e8390faaa85b5ab72fa9",
+      "createdAt": 1779147103842,
+      "updatedAt": 1779147103842
+    }
+  },
+  "sessions": {
+    "VnGtZrl3aNk7i04flmExGnYcIHttVoVR5OojfEuozfg.cw-zk-pRFAYLKPpqhqv5TMlHwZaXLJDAGfn8Cj2Algk": {
+      "token": "VnGtZrl3aNk7i04flmExGnYcIHttVoVR5OojfEuozfg.cw-zk-pRFAYLKPpqhqv5TMlHwZaXLJDAGfn8Cj2Algk",
+      "userId": "80aa3045-51ff-432c-a531-98ba84a5f722",
+      "email": "valid-sig@example.com",
+      "createdAt": 1779147103705,
+      "expiresAt": 1781739103705
+    },
+    "8E97UBOxo9E9H-PCINZfcVg9qAMaw_X6Dzcv_yvoOuw.8z-CsxzI3HpZSwDRpGAXzJHnQbuSwQtHvfx1OzuFCWw": {
+      "token": "8E97UBOxo9E9H-PCINZfcVg9qAMaw_X6Dzcv_yvoOuw.8z-CsxzI3HpZSwDRpGAXzJHnQbuSwQtHvfx1OzuFCWw",
+      "userId": "5168d7b5-aa97-4685-8ffa-38f308ffecd2",
+      "email": "duplicate-sig@example.com",
+      "createdAt": 1779147103833,
+      "expiresAt": 1781739103833
+    },
+    "gjrsv4EBBH7iHjBLPTG20bwF0rDIOFDNHDGxtoOdb40.q6f36_DYANRAzVVE4B1Q_pWgKXSVYDteYX5sp4DO-vc": {
+      "token": "gjrsv4EBBH7iHjBLPTG20bwF0rDIOFDNHDGxtoOdb40.q6f36_DYANRAzVVE4B1Q_pWgKXSVYDteYX5sp4DO-vc",
+      "userId": "985e4bb6-5cdc-4781-9481-c7f9dd92753e",
+      "email": "team-metrics@example.com",
+      "createdAt": 1779147103942,
+      "expiresAt": 1781739103942
+    }
+  },
+  "subscriptions": {
+    "valid-sig@example.com": {
+      "email": "valid-sig@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "stripe",
+      "source": "webhook",
+      "customerId": "cus_123",
+      "subscriptionId": "sub_123",
+      "updatedAt": 1779147103570
+    },
+    "duplicate-sig@example.com": {
+      "email": "duplicate-sig@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "stripe",
+      "source": "webhook",
+      "customerId": "cus_dupe_1",
+      "subscriptionId": "sub_dupe_1",
+      "updatedAt": 1779147103721
+    },
+    "team-metrics@example.com": {
+      "email": "team-metrics@example.com",
+      "planId": "team",
+      "status": "active",
+      "provider": "stripe",
+      "source": "webhook",
+      "updatedAt": 1779147103840
+    }
+  },
+  "webhookEvents": {
+    "evt_valid_sig_1": 1779147103571,
+    "evt_duplicate_sig_1": 1779147103721,
+    "evt_team_metrics_1": 1779147103840
+  },
+  "analyticsEvents": [],
+  "revenueEvents": [
+    {
+      "id": "ad188d89-36e6-4012-9001-33e0f71ed090",
+      "email": "valid-sig@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103570
+    },
+    {
+      "id": "fb2fc611-ed57-45aa-bc03-808cb516e0d2",
+      "email": "duplicate-sig@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103721
+    },
+    {
+      "id": "25a05b73-4ffe-4663-a514-52fc09373990",
+      "email": "team-metrics@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 49,
+      "deltaMrrUsd": 49,
+      "occurredAt": 1779147103840
+    }
+  ],
+  "webhookHealth": {
+    "totalReceived": 6,
+    "processedEvents": 3,
+    "duplicateEvents": 1,
+    "signatureMissing": 1,
+    "signatureInvalid": 1,
+    "parseErrors": 0,
+    "invalidPayload": 0,
+    "processingErrors": 0,
+    "lastEventAt": 1779147103840,
+    "lastErrorAt": 1779147103547
+  }
+}

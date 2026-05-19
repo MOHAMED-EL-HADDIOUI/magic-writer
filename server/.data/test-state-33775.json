@@ -1,0 +1,305 @@
+{
+  "users": {
+    "new-user@example.com": {
+      "id": "d9e3ee09-b634-44ca-86a9-95e5c95fc7cd",
+      "email": "new-user@example.com",
+      "passwordHash": "78b5ad84efcdb6f55e55caf8b5e58be8af6ba20d7f55a71c5a3c972b58d87ebbed769bd42ed09e832ab8e4db5fc6af9f5ea78f0239a9da47ef6be159f605a70a",
+      "passwordSalt": "ab3dd0b66377950626fc66c70bda9a69",
+      "createdAt": 1779147103759,
+      "updatedAt": 1779147103759
+    },
+    "active-user@example.com": {
+      "id": "d3fedb40-29b3-4179-b455-87e6467d768b",
+      "email": "active-user@example.com",
+      "passwordHash": "843b54cbf4d844f5b81da923ee63ed5e85a3bb99b4ac07f68103f7d3d2c5dc6fc4cc47d0520f415699e2c118229a7dda61603811de839859fe3f116ea6db4d09",
+      "passwordSalt": "c07a8a9615a47cafdd799c0befd89f07",
+      "createdAt": 1779147103870,
+      "updatedAt": 1779147103870
+    },
+    "webhook-user@example.com": {
+      "id": "69f69adc-7456-418f-98e7-14dceb5305f7",
+      "email": "webhook-user@example.com",
+      "passwordHash": "895f6eb69a06cbe79bd57052a68c4162cd788ecf257ecd77bf7844e31af629128a09bc989946dbb693e02c73d89e6e0d2e90a99cdf44a94d44170ef0f956a9d2",
+      "passwordSalt": "08d35d861abeffcc07a4f3747a375c95",
+      "createdAt": 1779147103992,
+      "updatedAt": 1779147103992
+    },
+    "dedupe-user@example.com": {
+      "id": "db93ade9-a412-4317-bc4c-738649b25b6b",
+      "email": "dedupe-user@example.com",
+      "passwordHash": "3f609345bd2c41b63b7c53528532eba71163845f7298f659688a782fde315916dfe038047b762ad132e834e8d8268a818effb995107675c655990ae9749a89db",
+      "passwordSalt": "223947855e6c570d9d67180be556fff1",
+      "createdAt": 1779147104094,
+      "updatedAt": 1779147104094
+    },
+    "account-user@example.com": {
+      "id": "20c934ed-8953-4bf4-a971-befb6fb34e8a",
+      "email": "account-user@example.com",
+      "passwordHash": "559d136856ac4e020f5c3c853b96a493e2c48173af4646fb55112399767d8d4cc9393ef5c1bbeb35ca26f3b73107cd2764b708e66f9d7712d0b7e6c43a2eb126",
+      "passwordSalt": "a3059673f6fe33cfbd457a7cc69779b3",
+      "createdAt": 1779147104184,
+      "updatedAt": 1779147104184
+    },
+    "logout-user@example.com": {
+      "id": "9f5d81e6-df9b-454d-be91-3c39d0e610fa",
+      "email": "logout-user@example.com",
+      "passwordHash": "0c4b37ba67768904067b6a83a1231c0f4f6cf04b2f7f9835068b328641a1132cd1a1fa46f521a5573fbad12993eb1f4897912c5449599bdfe3275322e4e23ab6",
+      "passwordSalt": "1dec117c80f6822202c5a3c077621d80",
+      "createdAt": 1779147104279,
+      "updatedAt": 1779147104279
+    },
+    "login-user@example.com": {
+      "id": "7a2a432a-da5a-4b61-a2af-50e94b84806f",
+      "email": "login-user@example.com",
+      "passwordHash": "5e175b2ad32ee189649a0ec896c72fe8f6033e361784132a5c645c247d214b209c7ad038a6dc85a7de74d268890fef525ced4fb64363147dceeda8616549a0b2",
+      "passwordSalt": "9cd4ec5d3ea665115fb4f8053bb654fa",
+      "createdAt": 1779147104388,
+      "updatedAt": 1779147104388
+    },
+    "portal-user@example.com": {
+      "id": "1e285240-1912-4508-8ac1-e36251c8635b",
+      "email": "portal-user@example.com",
+      "passwordHash": "f65d7feb0a8a5c20a83f362bdc7cef185a647e35572118abacd5efdceb3580682df31eb5f40cbf3e11e6eb35c2eabf8aace79058f12dd1ab7ca6538c524353b2",
+      "passwordSalt": "b092cf49d221d6b36e947043dd4c4b4f",
+      "createdAt": 1779147104588,
+      "updatedAt": 1779147104588
+    },
+    "metrics-user@example.com": {
+      "id": "ef855d5c-0eba-4542-8ebc-88f3ef82043d",
+      "email": "metrics-user@example.com",
+      "passwordHash": "4f48d1024e3eb3de0697d2cde8e1b3193ee1ca27776d241ad76ffe8d2290d8301fa17202f155731d25a077429a769864637ae7105a313cef149997f04999dd1d",
+      "passwordSalt": "8252f55f248969bcc5afbdb701886aff",
+      "createdAt": 1779147104682,
+      "updatedAt": 1779147104682
+    }
+  },
+  "sessions": {
+    "dQGv1kyYubSr3xbN6eRuIL99WD2um8zro4Z-DB-ZKNA.ZEkebkgCr-ZqFsoSYUS1vDMYJtVFxyvNUliUsvIp2_g": {
+      "token": "dQGv1kyYubSr3xbN6eRuIL99WD2um8zro4Z-DB-ZKNA.ZEkebkgCr-ZqFsoSYUS1vDMYJtVFxyvNUliUsvIp2_g",
+      "userId": "d9e3ee09-b634-44ca-86a9-95e5c95fc7cd",
+      "email": "new-user@example.com",
+      "createdAt": 1779147103860,
+      "expiresAt": 1781739103860
+    },
+    "sWI9h_EzhcWHQctQpyUB1tXyDspLQIw_v_kToTAN3o0.V2fn7MVG5OSXnD_RBuxPmbuD9Yy5q1u1BSh5vH_bx80": {
+      "token": "sWI9h_EzhcWHQctQpyUB1tXyDspLQIw_v_kToTAN3o0.V2fn7MVG5OSXnD_RBuxPmbuD9Yy5q1u1BSh5vH_bx80",
+      "userId": "d3fedb40-29b3-4179-b455-87e6467d768b",
+      "email": "active-user@example.com",
+      "createdAt": 1779147103980,
+      "expiresAt": 1781739103980
+    },
+    "pxDzvJ2kKdM05VgHYv2G7iYEk7707I2z8wom2D54lJw.Zv5FYQhZPMUTcxzUvwjRVD87sdRdbflyrpyBef8SmNA": {
+      "token": "pxDzvJ2kKdM05VgHYv2G7iYEk7707I2z8wom2D54lJw.Zv5FYQhZPMUTcxzUvwjRVD87sdRdbflyrpyBef8SmNA",
+      "userId": "69f69adc-7456-418f-98e7-14dceb5305f7",
+      "email": "webhook-user@example.com",
+      "createdAt": 1779147104076,
+      "expiresAt": 1781739104076
+    },
+    "uKdWTUsRLqVpKabsV8H4Sm9gV6Tq7UUEfNntmJ7tjLY._S0-s2mI_tKKEUTQB_sm_sI7KebLp_FvwXvbF-fT7U0": {
+      "token": "uKdWTUsRLqVpKabsV8H4Sm9gV6Tq7UUEfNntmJ7tjLY._S0-s2mI_tKKEUTQB_sm_sI7KebLp_FvwXvbF-fT7U0",
+      "userId": "db93ade9-a412-4317-bc4c-738649b25b6b",
+      "email": "dedupe-user@example.com",
+      "createdAt": 1779147104176,
+      "expiresAt": 1781739104176
+    },
+    "PQEtoWNWRqODD265ZmlDeb9qUXzVoq0Onqpa7kNj2Ks.O7tB8kd0a8_3JM6Og4vZrctu3T7IVlifbD1G081nryo": {
+      "token": "PQEtoWNWRqODD265ZmlDeb9qUXzVoq0Onqpa7kNj2Ks.O7tB8kd0a8_3JM6Og4vZrctu3T7IVlifbD1G081nryo",
+      "userId": "20c934ed-8953-4bf4-a971-befb6fb34e8a",
+      "email": "account-user@example.com",
+      "createdAt": 1779147104272,
+      "expiresAt": 1781739104272
+    },
+    "ij4SkoorNxwJkZxeMRygVUgJwR_TZss11d_zsz9Q3l8.jYUbaaKWfc4ROU9KBBxUPJr5vhM_A53sTOwosH8JMzo": {
+      "token": "ij4SkoorNxwJkZxeMRygVUgJwR_TZss11d_zsz9Q3l8.jYUbaaKWfc4ROU9KBBxUPJr5vhM_A53sTOwosH8JMzo",
+      "userId": "7a2a432a-da5a-4b61-a2af-50e94b84806f",
+      "email": "login-user@example.com",
+      "createdAt": 1779147104487,
+      "expiresAt": 1781739104487
+    },
+    "T7u6EWExbev9Ozrrl6VJg8XIV5rsmWJZZ_h1g_OFjps.zU3y1gR88BXXYYI9LeZ36EF58rVvKfDtVitVU7PCCOs": {
+      "token": "T7u6EWExbev9Ozrrl6VJg8XIV5rsmWJZZ_h1g_OFjps.zU3y1gR88BXXYYI9LeZ36EF58rVvKfDtVitVU7PCCOs",
+      "userId": "1e285240-1912-4508-8ac1-e36251c8635b",
+      "email": "portal-user@example.com",
+      "createdAt": 1779147104670,
+      "expiresAt": 1781739104670
+    },
+    "kwkp9JT1oEbC3VH35lP9xMbKq5He73yamSjAJTXmQzI.WHSQi3Ad-mzpWbfHKyxp4qdXomtNv8wu9yooVO9wrkc": {
+      "token": "kwkp9JT1oEbC3VH35lP9xMbKq5He73yamSjAJTXmQzI.WHSQi3Ad-mzpWbfHKyxp4qdXomtNv8wu9yooVO9wrkc",
+      "userId": "ef855d5c-0eba-4542-8ebc-88f3ef82043d",
+      "email": "metrics-user@example.com",
+      "createdAt": 1779147104775,
+      "expiresAt": 1781739104775
+    }
+  },
+  "subscriptions": {
+    "writer@example.com": {
+      "email": "writer@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "mock",
+      "source": "checkout",
+      "updatedAt": 1779147103755
+    },
+    "active-user@example.com": {
+      "email": "active-user@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "mock",
+      "source": "checkout",
+      "updatedAt": 1779147103984
+    },
+    "webhook-user@example.com": {
+      "email": "webhook-user@example.com",
+      "planId": "team",
+      "status": "active",
+      "provider": "mock",
+      "source": "webhook",
+      "updatedAt": 1779147103991
+    },
+    "dedupe-user@example.com": {
+      "email": "dedupe-user@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "mock",
+      "source": "webhook",
+      "updatedAt": 1779147104089
+    },
+    "portal-user@example.com": {
+      "email": "portal-user@example.com",
+      "planId": "pro",
+      "status": "active",
+      "provider": "mock",
+      "source": "checkout",
+      "updatedAt": 1779147104676
+    },
+    "metrics-user@example.com": {
+      "email": "metrics-user@example.com",
+      "planId": "team",
+      "status": "active",
+      "provider": "mock",
+      "source": "checkout",
+      "updatedAt": 1779147104783
+    }
+  },
+  "webhookEvents": {
+    "evt_dedupe_1": 1779147104089
+  },
+  "analyticsEvents": [
+    {
+      "id": "cc40db83-5dd8-4a47-a10e-864e8ed0b9c5",
+      "category": "engagement",
+      "action": "page_view",
+      "label": "pricing",
+      "page": "/pricing",
+      "metadata": {
+        "source": "test"
+      },
+      "receivedAt": 1779147104084,
+      "sessionEmail": ""
+    },
+    {
+      "id": "7023d195-6d15-494f-a10c-ebe94b864154",
+      "category": "engagement",
+      "action": "page_view",
+      "label": "pricing",
+      "page": "/pricing",
+      "metadata": {
+        "source": "test"
+      },
+      "receivedAt": 1779147104786,
+      "sessionEmail": ""
+    },
+    {
+      "id": "78f17856-09f5-4254-ab99-4c2c76abab30",
+      "category": "engagement",
+      "action": "pricing_plan_selected",
+      "label": "team",
+      "page": "/pricing",
+      "metadata": {
+        "source": "test"
+      },
+      "receivedAt": 1779147104789,
+      "sessionEmail": ""
+    },
+    {
+      "id": "abb1d73a-0a69-4cdb-9390-19b60c7f6a84",
+      "category": "engagement",
+      "action": "checkout_session_created",
+      "label": "team",
+      "page": "/pricing",
+      "metadata": {
+        "source": "test"
+      },
+      "receivedAt": 1779147104795,
+      "sessionEmail": ""
+    }
+  ],
+  "revenueEvents": [
+    {
+      "id": "5b16dcc7-fb96-46e8-8af7-814a7eaa8fc9",
+      "email": "writer@example.com",
+      "source": "checkout",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103755
+    },
+    {
+      "id": "37d6fe86-f75d-43e8-a81f-0571f9c78d3f",
+      "email": "active-user@example.com",
+      "source": "checkout",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147103984
+    },
+    {
+      "id": "aad071c5-545d-41f1-b9d3-1bfdccb05b75",
+      "email": "webhook-user@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 49,
+      "deltaMrrUsd": 49,
+      "occurredAt": 1779147103991
+    },
+    {
+      "id": "8f658330-b9d3-44db-ae87-472d5d19ded3",
+      "email": "dedupe-user@example.com",
+      "source": "webhook",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147104089
+    },
+    {
+      "id": "ad52fd82-14a9-436d-9c0d-af2afcc5d481",
+      "email": "portal-user@example.com",
+      "source": "checkout",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 19,
+      "deltaMrrUsd": 19,
+      "occurredAt": 1779147104676
+    },
+    {
+      "id": "f149216f-6d5a-4090-83ee-d85537de7001",
+      "email": "metrics-user@example.com",
+      "source": "checkout",
+      "previousMrrUsd": 0,
+      "nextMrrUsd": 49,
+      "deltaMrrUsd": 49,
+      "occurredAt": 1779147104783
+    }
+  ],
+  "webhookHealth": {
+    "totalReceived": 5,
+    "processedEvents": 2,
+    "duplicateEvents": 1,
+    "signatureMissing": 0,
+    "signatureInvalid": 0,
+    "parseErrors": 1,
+    "invalidPayload": 1,
+    "processingErrors": 0,
+    "lastEventAt": 1779147104802,
+    "lastErrorAt": 1779147104802
+  }
+}
